@@ -2,6 +2,8 @@
 
 Test a product pitch with a short MP4 before paying for a full shoot. This official Cormak client brings the [AI Video Generator](https://app.cormak.app/video) into a Docker workflow. Use Text to Video to block out a scene or Image to Video to anchor a shot to a product photograph.
 
+[Recover a job after its container exits](https://cormak-group.gitlab.io/recovery/) in the Cormak API field guide.
+
 ## Docker AI Video Generation for a product launch
 
 For a coffee shop, start with a slow push toward a cup at sunrise. Review steam, camera motion and the shape of the cup. For a second shot, mount a real photograph and keep the movement subtle. Check lettering frame by frame before publishing. You can use the finished clip on a landing page built in Cormak.
